@@ -1,0 +1,170 @@
+/* Complementos de estilo do Portal SWORD-BH sobre a base mockup3 */
+
+/* Garante largura identica para todas as 7 colunas do calendario */
+.calendar-head,
+.calendar-grid
+{
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+}
+
+.cal-day a
+{
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+/* Badges adicionais coerentes com a paleta da guilda */
+.pill.blue
+{
+    background: #1b4d6e;
+    color: #bfe8ff;
+}
+
+/* Cards de selecao de mesa nos formularios publicos */
+.table-option-card
+{
+    display: block;
+    background: #0c2233;
+    border: 1px solid #486475;
+    border-radius: 7px;
+    padding: 14px 16px;
+    cursor: pointer;
+    transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.table-option-card:hover
+{
+    border-color: #d8b46e;
+    background: #112d42;
+}
+
+.table-option-card.is-full
+{
+    opacity: 0.72;
+    border-style: dashed;
+    border-color: #7c4949;
+    cursor: not-allowed;
+}
+
+/* Bloco somente leitura da sinopse original enviada pelo mestre na curadoria */
+.synopsis-readonly-box
+{
+    background: #081622;
+    border: 1px dashed #8f754c;
+    border-radius: 6px;
+    padding: 12px 14px;
+    color: #d8cdb8;
+    font-size: 0.9rem;
+    white-space: pre-line;
+    max-height: 180px;
+    overflow-y: auto;
+}
+
+/* Imagens e miniaturas do catalogo de mesas, flyers e galerias */
+.event-flyer-img
+{
+    width: 100%;
+    max-height: 440px;
+    object-fit: contain;
+    border-radius: 6px;
+    background: #06121c;
+    border: 1px solid #7d643b;
+}
+
+.table-cover-thumb
+{
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+    border-radius: 6px;
+    border: 1px solid #8f754c;
+    background: #071420;
+}
+
+.gallery-thumb-img
+{
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 5px;
+    cursor: pointer;
+    border: 1px solid #6e5936;
+}
+
+.news-cover-hero
+{
+    width: 100%;
+    max-height: 320px;
+    object-fit: cover;
+    border-radius: 6px;
+    border: 1px solid #816a3c;
+}
+
+/* Corrige seta e padding de selects sobrescritos por background shorthand no tema base */
+.form-select
+{
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+    height: 46px;
+    line-height: 1.5;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    background-color: #0b1a25;
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3e%3cpath fill='none' stroke='%23e6d3aa' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='m2 5 6 6 6-6'/%3e%3c/svg%3e");
+    background-repeat: no-repeat;
+    background-position: right 0.75rem center;
+    background-size: 16px 12px;
+    padding: 10px 2.25rem 10px 12px;
+}
+
+.form-select:focus
+{
+    background-color: #132c3a;
+}
+
+/* Modal scrollable mantendo cabecalho e rodape sempre visiveis */
+.modal-dialog-scrollable .modal-body
+{
+    max-height: calc(100vh - 200px);
+    overflow-y: auto;
+}
+
+/* Sobreposicao segura de toasts e modais */
+.sword-toast-host
+{
+    z-index: 1090;
+}
+
+.border-gold
+{
+    border: 1px solid #c09a55 !important;
+}
+
+.small-btn
+{
+    padding: 7px 14px;
+    font-size: 0.82rem;
+}
+
+.sword-qr-box
+{
+    background: #ffffff;
+    padding: 16px;
+    border-radius: 8px;
+    display: inline-block;
+    border: 2px solid #c09a55;
+}
+
+.sword-copy-box
+{
+    background: #071420;
+    border: 1px solid #57626a;
+    border-radius: 5px;
+    padding: 8px 12px;
+    font-size: 0.83rem;
+    color: #f3d28f;
+    word-break: break-all;
+}

@@ -1,0 +1,55 @@
+<header class="topbar sticky-top">
+    <div class="container-fluid px-lg-5 d-flex align-items-center justify-content-between gap-3">
+        <a class="brand d-flex align-items-center gap-2" href="#/inicio">
+            <img src="app/assets/img/logo-transparente.png" alt="Sword BH">
+            <span>
+                <strong>SWORD<span class="gold">·BH</span></strong>
+                <small>ASSOCIAÇÃO DE RPG</small>
+            </span>
+        </a>
+        <button class="navbar-toggler d-lg-none btn btn-outline-light" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileNav" aria-label="Abrir menu">
+            <i class="bi bi-list fs-4"></i>
+        </button>
+        <nav class="d-none d-lg-flex align-items-center gap-1" id="mainNav">
+            <a href="#/inicio">Início</a>
+            <a href="#/eventos">Eventos</a>
+            <a href="#/blog">Notícias</a>
+            <a href="#/galerias">Galerias</a>
+            <a href="#/enviar-fotos">Enviar fotos</a>
+            <a href="#/admin" class="nav-admin">Área administrativa</a>
+        </nav>
+    </div>
+</header>
+
+<div class="offcanvas offcanvas-end" id="mobileNav" tabindex="-1">
+    <div class="offcanvas-header">
+        <h5 class="mb-0">Explorar Sword BH</h5>
+        <button class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Fechar"></button>
+    </div>
+    <div class="offcanvas-body d-flex flex-column" id="mobileLinks">
+        <a href="#/inicio">Início</a>
+        <a href="#/eventos">Eventos</a>
+        <a href="#/blog">Notícias</a>
+        <a href="#/galerias">Galerias</a>
+        <a href="#/enviar-fotos">Enviar fotos</a>
+        <a href="#/admin">Área administrativa</a>
+    </div>
+</div>
+
+<main id="app" class="conteudo-interno" aria-live="polite">
+    <div class="container py-5 text-center">
+        <div class="spinner-border text-warning" role="status">
+            <span class="visually-hidden">Carregando...</span>
+        </div>
+    </div>
+</main>
+
+<footer>
+    <div class="container py-4 d-flex flex-column flex-md-row justify-content-between gap-2">
+        <span>⚔ SWORD BH · A aventura começa à mesa.</span>
+        <span>Associação Municipal de Jogadores de RPG de BH · 2026</span>
+    </div>
+</footer>
+
+<div id="swordToastContainer" class="toast-container position-fixed bottom-0 end-0 p-3 sword-toast-host"></div>
+<div id="swordModalHost"></div>
