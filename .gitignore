@@ -1,0 +1,42 @@
+# Ambientes e Configuracoes Sensiveis
+.env
+*.env
+.env.local
+.env.*.local
+kore-api/.env
+kore-front/.env
+
+# Prototipos antigos preservados localmente
+prototipo/
+
+# Dependencias e Pacotes
+vendor/
+node_modules/
+
+# Logs e Dados Temporarios
+*.log
+logs/
+tmp/
+temp/
+
+# IDEs e Editores
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+.DS_Store
+Thumbs.db
+
+# Uploads / Arquivos gerados por usuarios
+uploads/
+kore-api/uploads/*
+!kore-api/uploads/.gitkeep
+!kore-api/uploads/.htaccess
+storage/logs/
+storage/framework/
+
+# Banco de dados local SQLite
+*.sqlite
+*.sqlite3
+*.db
+!kore-api/app/database/.gitkeep
